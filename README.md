@@ -31,7 +31,7 @@ Want to build it with us? Internships in development, AI, automation, design, sa
 
 ### Open source
 
-**Free courses** (exercises, solutions and checks, with a full video course on [YouTube](https://www.youtube.com/@HassanAILabs)):
+**Free courses** (exercises, solutions and automatic checks; each has a full free video course on YouTube):
 [C++ for Beginners](https://github.com/mrahmadhassankhan/hassanailabs-cpp-beginners) ·
 [Python for AI: Beginner](https://github.com/mrahmadhassankhan/hassanailabs-python-ai-beginners) ·
 [Python for AI: Intermediate](https://github.com/mrahmadhassankhan/hassanailabs-python-ai-intermediate) ·
