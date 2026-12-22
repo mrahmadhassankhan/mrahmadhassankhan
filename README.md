@@ -29,6 +29,27 @@ An **AI receptionist for clinics** that answers patients on WhatsApp and on the 
 
 Want to build it with us? Internships in development, AI, automation, design, sales, marketing and HR: [hassanailabs.com/careers](https://hassanailabs.com/careers/)
 
+### Open source
+
+**Free courses** (exercises, solutions and checks, with a full video course on [YouTube](https://www.youtube.com/@HassanAILabs)):
+[C++ for Beginners](https://github.com/mrahmadhassankhan/hassanailabs-cpp-beginners) ·
+[Python for AI: Beginner](https://github.com/mrahmadhassankhan/hassanailabs-python-ai-beginners) ·
+[Python for AI: Intermediate](https://github.com/mrahmadhassankhan/hassanailabs-python-ai-intermediate) ·
+[JavaScript for AI: Beginner](https://github.com/mrahmadhassankhan/hassanailabs-js-ai-beginners) ·
+[Intermediate](https://github.com/mrahmadhassankhan/hassanailabs-js-ai-intermediate) ·
+[Expert](https://github.com/mrahmadhassankhan/hassanailabs-js-ai-expert)
+
+**npm packages** (zero dependencies, TypeScript types included):
+
+| Package | What it does |
+| --- | --- |
+| [json-repair-lite](https://www.npmjs.com/package/json-repair-lite) | Fix broken JSON from LLMs |
+| [sse-stream-lite](https://www.npmjs.com/package/sse-stream-lite) | Parse streaming responses from OpenAI, Anthropic and Gemini |
+| [tokens-estimate](https://www.npmjs.com/package/tokens-estimate) | Estimate, truncate and chunk prompts by token count |
+| [prompt-fill](https://www.npmjs.com/package/prompt-fill) | Tiny prompt templates with variables, if and each |
+| [envtype-lite](https://www.npmjs.com/package/envtype-lite) | Validate and type `process.env` |
+| [cronz-scheduler](https://www.npmjs.com/package/cronz-scheduler) | Cron and interval scheduler for Node.js |
+
 ### Tools I work with
 
 **AI and automation**
