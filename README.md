@@ -31,24 +31,56 @@ Want to build it with us? Internships in development, AI, automation, design, sa
 
 ### Open source
 
-**Free courses** (exercises, solutions and automatic checks; each has a full free video course on YouTube):
-[C++ for Beginners](https://github.com/mrahmadhassankhan/hassanailabs-cpp-beginners) ·
-[Python for AI: Beginner](https://github.com/mrahmadhassankhan/hassanailabs-python-ai-beginners) ·
-[Python for AI: Intermediate](https://github.com/mrahmadhassankhan/hassanailabs-python-ai-intermediate) ·
-[JavaScript for AI: Beginner](https://github.com/mrahmadhassankhan/hassanailabs-js-ai-beginners) ·
-[Intermediate](https://github.com/mrahmadhassankhan/hassanailabs-js-ai-intermediate) ·
-[Expert](https://github.com/mrahmadhassankhan/hassanailabs-js-ai-expert)
+I publish small, dependency-free tools for people building with LLMs. **22 packages on npm**, MIT licensed, with TypeScript types and tests.
 
-**npm packages** (zero dependencies, TypeScript types included):
+#### Featured: AI agents, voice and LLM plumbing
 
-| Package | What it does |
-| --- | --- |
-| [json-repair-lite](https://www.npmjs.com/package/json-repair-lite) | Fix broken JSON from LLMs |
-| [sse-stream-lite](https://www.npmjs.com/package/sse-stream-lite) | Parse streaming responses from OpenAI, Anthropic and Gemini |
-| [tokens-estimate](https://www.npmjs.com/package/tokens-estimate) | Estimate, truncate and chunk prompts by token count |
-| [prompt-fill](https://www.npmjs.com/package/prompt-fill) | Tiny prompt templates with variables, if and each |
-| [envtype-lite](https://www.npmjs.com/package/envtype-lite) | Validate and type `process.env` |
-| [cronz-scheduler](https://www.npmjs.com/package/cronz-scheduler) | Cron and interval scheduler for Node.js |
+| Package | What it does | npm |
+| --- | --- | --- |
+| [**tool-sentinel**](https://www.npmjs.com/package/tool-sentinel) | A safety layer between an AI agent and its tools: approvals, budgets, loop detection, secret scrubbing and prompt-injection defense. Works with MCP. | ![npm](https://img.shields.io/npm/v/tool-sentinel?style=flat-square&color=cb3837&label=) |
+| [**prompt-injection-scan**](https://www.npmjs.com/package/prompt-injection-scan) | Scan web pages, emails and documents for prompt-injection attacks before they reach your LLM. | ![npm](https://img.shields.io/npm/v/prompt-injection-scan?style=flat-square&color=cb3837&label=) |
+| [**llm-schema-check**](https://www.npmjs.com/package/llm-schema-check) | Validate LLM JSON against a schema and retry with plain-English feedback until it is right. | ![npm](https://img.shields.io/npm/v/llm-schema-check?style=flat-square&color=cb3837&label=) |
+| [**tts-prep**](https://www.npmjs.com/package/tts-prep) | Voice agents: stream tokens into sentence chunks for TTS, and turn numbers, money, dates and markdown into speakable words. | ![npm](https://img.shields.io/npm/v/tts-prep?style=flat-square&color=cb3837&label=) |
+| [**llm-msg-convert**](https://www.npmjs.com/package/llm-msg-convert) | Switch between OpenAI, Anthropic and Gemini without rewriting chat history and tool calls. | ![npm](https://img.shields.io/npm/v/llm-msg-convert?style=flat-square&color=cb3837&label=) |
+| [**llm-tool-convert**](https://www.npmjs.com/package/llm-tool-convert) | Convert tool and function definitions between OpenAI, Anthropic, Gemini and MCP. | ![npm](https://img.shields.io/npm/v/llm-tool-convert?style=flat-square&color=cb3837&label=) |
+| [**tool-call-assemble**](https://www.npmjs.com/package/tool-call-assemble) | Join streamed tool-call fragments from any provider into complete calls, with partial arguments for live UIs. | ![npm](https://img.shields.io/npm/v/tool-call-assemble?style=flat-square&color=cb3837&label=) |
+
+<details>
+<summary><b>More packages</b> (16 small utilities)</summary>
+
+| Package | What it does | npm |
+| --- | --- | --- |
+| [**json-repair-lite**](https://www.npmjs.com/package/json-repair-lite) | Fix broken JSON from LLMs | ![npm](https://img.shields.io/npm/v/json-repair-lite?style=flat-square&color=cb3837&label=) |
+| [**sse-stream-lite**](https://www.npmjs.com/package/sse-stream-lite) | Parse streaming responses (OpenAI, Anthropic, Gemini) | ![npm](https://img.shields.io/npm/v/sse-stream-lite?style=flat-square&color=cb3837&label=) |
+| [**tokens-estimate**](https://www.npmjs.com/package/tokens-estimate) | Estimate, truncate and chunk prompts by token count | ![npm](https://img.shields.io/npm/v/tokens-estimate?style=flat-square&color=cb3837&label=) |
+| [**prompt-fill**](https://www.npmjs.com/package/prompt-fill) | Tiny prompt templates | ![npm](https://img.shields.io/npm/v/prompt-fill?style=flat-square&color=cb3837&label=) |
+| [**llm-retry-lite**](https://www.npmjs.com/package/llm-retry-lite) | Retry with backoff, jitter and Retry-After | ![npm](https://img.shields.io/npm/v/llm-retry-lite?style=flat-square&color=cb3837&label=) |
+| [**llm-cache-lite**](https://www.npmjs.com/package/llm-cache-lite) | Cache async calls with TTL and de-duplication | ![npm](https://img.shields.io/npm/v/llm-cache-lite?style=flat-square&color=cb3837&label=) |
+| [**chat-history-trim**](https://www.npmjs.com/package/chat-history-trim) | Keep chat history inside a token budget | ![npm](https://img.shields.io/npm/v/chat-history-trim?style=flat-square&color=cb3837&label=) |
+| [**cosine-lite**](https://www.npmjs.com/package/cosine-lite) | Cosine similarity and top-K search for embeddings | ![npm](https://img.shields.io/npm/v/cosine-lite?style=flat-square&color=cb3837&label=) |
+| [**text-chunker-lite**](https://www.npmjs.com/package/text-chunker-lite) | Overlapping chunks for RAG | ![npm](https://img.shields.io/npm/v/text-chunker-lite?style=flat-square&color=cb3837&label=) |
+| [**mask-secrets-lite**](https://www.npmjs.com/package/mask-secrets-lite) | Mask keys, tokens and card numbers before logging or prompting | ![npm](https://img.shields.io/npm/v/mask-secrets-lite?style=flat-square&color=cb3837&label=) |
+| [**call-limiter-lite**](https://www.npmjs.com/package/call-limiter-lite) | Rate limiter and concurrency limiter | ![npm](https://img.shields.io/npm/v/call-limiter-lite?style=flat-square&color=cb3837&label=) |
+| [**promise-map-lite**](https://www.npmjs.com/package/promise-map-lite) | Async map and filter with a concurrency limit | ![npm](https://img.shields.io/npm/v/promise-map-lite?style=flat-square&color=cb3837&label=) |
+| [**safe-fetch-lite**](https://www.npmjs.com/package/safe-fetch-lite) | fetch with timeout, retries and readable errors | ![npm](https://img.shields.io/npm/v/safe-fetch-lite?style=flat-square&color=cb3837&label=) |
+| [**envtype-lite**](https://www.npmjs.com/package/envtype-lite) | Validate and type process.env | ![npm](https://img.shields.io/npm/v/envtype-lite?style=flat-square&color=cb3837&label=) |
+| [**ms-parse-lite**](https://www.npmjs.com/package/ms-parse-lite) | Parse and format durations like 1h30m | ![npm](https://img.shields.io/npm/v/ms-parse-lite?style=flat-square&color=cb3837&label=) |
+| [**cronz-scheduler**](https://www.npmjs.com/package/cronz-scheduler) | Cron and interval scheduler for Node.js | ![npm](https://img.shields.io/npm/v/cronz-scheduler?style=flat-square&color=cb3837&label=) |
+
+</details>
+
+#### Free courses with real exercises
+
+Every lesson has a video, starter code, an automatic check and a solution. All free: [hassanailabs.com/courses](https://hassanailabs.com/courses/)
+
+| Course | Lessons | Code |
+| --- | --- | --- |
+| C++ for Beginners | 44 | [exercises](https://github.com/mrahmadhassankhan/hassanailabs-cpp-beginners) |
+| Python for AI: Beginner | 27 | [exercises](https://github.com/mrahmadhassankhan/hassanailabs-python-ai-beginners) |
+| Python for AI: Intermediate | 36 | [exercises](https://github.com/mrahmadhassankhan/hassanailabs-python-ai-intermediate) |
+| JavaScript for AI: Beginner | 14 | [exercises](https://github.com/mrahmadhassankhan/hassanailabs-js-ai-beginners) |
+| JavaScript for AI: Intermediate | 16 | [exercises](https://github.com/mrahmadhassankhan/hassanailabs-js-ai-intermediate) |
+| JavaScript for AI: Expert | 16 | [exercises](https://github.com/mrahmadhassankhan/hassanailabs-js-ai-expert) |
 
 ### Tools I work with
 
