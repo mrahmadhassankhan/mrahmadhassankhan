@@ -23,11 +23,11 @@
 
 Every project starts with a fixed price in writing, the client owns the code, and we fix what we built for free for 14 days after launch.
 
-### Building now
+### Internship applications are open
 
-An **AI receptionist for clinics** that answers patients on WhatsApp and on the clinic's website, in English, Urdu and Roman Urdu, and takes appointment requests that staff confirm. Built with our intern team, from requirements to a trial with real clinics.
+A free, fully remote, 3-month learning internship (unpaid), open to any country: Full Stack, AI Engineering, Python, Frontend, Backend and Automation. You build your own projects and get them reviewed.
 
-Want to build it with us? Internships in development, AI, automation, design, sales, marketing and HR: [hassanailabs.com/careers](https://hassanailabs.com/careers/)
+**[Apply here](https://hassanailabs.com/careers/apply/)**
 
 ### Open source
 
